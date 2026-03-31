@@ -10,7 +10,6 @@
   display: flex;
   justify-content: space-between;
   align-items: flex-start;
-  font-size: 9px;
   font-weight: 500;
   padding: 10px;
 }
@@ -19,23 +18,21 @@
   list-style: none;
   text-decoration: none;
   cursor: pointer;
+  font-size: 13px;
   font-family: 'Inter', sans-serif;
 }
 
-.nav_flex a {
+.main_page {
   list-style: none;
   text-decoration: none;
   cursor: pointer;
+  font-size: 13px;
+  color: var(--color-black);
   font-family: 'Inter', sans-serif;
-  margin: 0;
 }
 
 .ul {
   display: flex;
   flex-direction: column;
-  gap: 2px;
-}
-
-.ul h2 {
-  margin: 0;
+  gap: 5px;
 }

@@ -1,5 +1,7 @@
 import styles from "./navbar.module.css";
 import Nav_constants from "../ui/nav_constants";
+import { constants } from "@/lib/constants";
+import Nav_details from "../ui/nav_details";
 
 export default function Navbar() {
 
@@ -10,21 +12,19 @@ export default function Navbar() {
         <div className={styles.nav_flex}>
 
           <div>
-            <a href="/">alibekov azimbek</a>
+            <a className={styles.main_page} href="/">
+              <Nav_details data={constants.main_page} />
+            </a>
           </div>
 
           <div>
             <ul className={styles.ul}>
-              <a href="">twitter</a>
-              <a href="">gitHub</a>
-              <a href="">dribbble</a>
-              <a href="">linkedIn</a>
               <Nav_constants />
             </ul>
           </div>
 
           <div>
-            <h2>tashkent, uzbekistan</h2>
+            <Nav_details data={constants.location} />
           </div>
 
           <div>
